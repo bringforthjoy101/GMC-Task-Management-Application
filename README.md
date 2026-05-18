@@ -5,6 +5,15 @@ and manage personalized task lists with statuses, deadlines, priorities, tags, a
 Includes filtering, search, sorting, pagination, a kanban board with drag-and-drop, and
 dark mode.
 
+## 🚀 Live demo
+
+**Try it now → [gmc-task-management-application.vercel.app](https://gmc-task-management-application.vercel.app/login)**
+
+Create a free account in a few seconds and explore — create tasks, drag them across the
+kanban board, toggle subtasks, switch to dark mode. The backend runs on Render's free
+tier, so the very first request after the API has been idle may take ~30 seconds to wake
+up; subsequent requests are instant.
+
 ## Stack
 
 | Layer | Tech |
